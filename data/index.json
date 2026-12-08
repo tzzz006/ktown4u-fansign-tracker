@@ -1,11 +1,24 @@
 {
- "updatedAt": "2026-12-08T12:07:54+00:00",
+ "updatedAt": "2026-12-08T22:34:53+00:00",
  "platforms": [
   {
    "id": "ktown4u",
    "name": "Ktown4u",
    "supported": true,
    "events": [
+    {
+     "eventNo": "44638580",
+     "title": "AMPERS&ONE",
+     "description": "ON / Off-line Video Call",
+     "start": "2026-12-08 15:00:00.0",
+     "end": "2026-12-11 00:00:00.0",
+     "autofound": true,
+     "status": "live",
+     "tracked": true,
+     "hasSummary": false,
+     "total": 6046,
+     "members": 17
+    },
     {
      "eventNo": "44701958",
      "title": "FanSignal Lip Balm",
@@ -16,7 +29,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 221516,
+     "total": 221535,
      "members": 61
     },
     {
@@ -29,7 +42,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 229773,
+     "total": 229777,
      "members": 56
     },
     {
@@ -772,17 +785,6 @@
      "hasSummary": true,
      "total": 226589,
      "members": 30
-    },
-    {
-     "eventNo": "44638580",
-     "title": "AMPERS&ONE",
-     "description": "ON / Off-line Video Call",
-     "start": "2026-12-08 15:00:00.0",
-     "end": "2026-12-11 00:00:00.0",
-     "autofound": true,
-     "status": "upcoming",
-     "tracked": false,
-     "hasSummary": false
     }
    ]
   },
