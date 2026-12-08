@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T01:23:15+00:00",
+ "updatedAt": "2026-12-08T11:19:46+00:00",
  "platforms": [
   {
    "id": "ktown4u",
@@ -16,7 +16,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 221501,
+     "total": 221516,
      "members": 61
     },
     {
@@ -29,7 +29,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 229764,
+     "total": 229773,
      "members": 56
     },
     {
@@ -772,6 +772,17 @@
      "hasSummary": true,
      "total": 226589,
      "members": 30
+    },
+    {
+     "eventNo": "44638580",
+     "title": "AMPERS&ONE",
+     "description": "ON / Off-line Video Call",
+     "start": "2026-12-08 15:00:00.0",
+     "end": "2026-12-11 00:00:00.0",
+     "autofound": true,
+     "status": "upcoming",
+     "tracked": false,
+     "hasSummary": false
     }
    ]
   },
