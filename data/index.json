@@ -1,24 +1,11 @@
 {
- "updatedAt": "2026-12-13T17:19:00+00:00",
+ "updatedAt": "2026-12-14T06:43:25+00:00",
  "platforms": [
   {
    "id": "ktown4u",
    "name": "Ktown4u",
    "supported": true,
    "events": [
-    {
-     "eventNo": "44701958",
-     "title": "FanSignal Lip Balm",
-     "description": "Shopping Rewards",
-     "start": "2026-12-04 11:00:00.0",
-     "end": "2026-12-13 23:59:00.0",
-     "autofound": true,
-     "status": "live",
-     "tracked": true,
-     "hasSummary": false,
-     "total": 221642,
-     "members": 61
-    },
     {
      "eventNo": "44553792",
      "title": "SM FanSignal Lip Balm x Ktown4u",
@@ -29,7 +16,7 @@
      "status": "live",
      "tracked": true,
      "hasSummary": false,
-     "total": 229898,
+     "total": 229919,
      "members": 56
     },
     {
@@ -785,6 +772,30 @@
      "hasSummary": true,
      "total": 6087,
      "members": 17
+    },
+    {
+     "eventNo": "44701958",
+     "title": "FanSignal Lip Balm",
+     "description": "Shopping Rewards",
+     "start": "2026-12-04 11:00:00.0",
+     "end": "2026-12-13 23:59:00.0",
+     "autofound": true,
+     "status": "ended",
+     "tracked": true,
+     "hasSummary": true,
+     "total": 221642,
+     "members": 61
+    },
+    {
+     "eventNo": "44703668",
+     "title": "ONEWE",
+     "description": "On / Off-line Sign Event",
+     "start": "2026-12-14 12:00:00.0",
+     "end": "2026-12-21 00:00:00.0",
+     "autofound": true,
+     "status": "upcoming",
+     "tracked": false,
+     "hasSummary": false
     }
    ]
   },
